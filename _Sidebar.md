@@ -3,15 +3,14 @@
 ## Development 
 
 [Design](https://github.com/OpMonTeam/OpMon/wiki/OpMon-design-document)  
-[Coding conventions](https://github.com/OpMonTeam/OpMon/wiki/Coding-conventions)  
 [Releases](https://github.com/OpMonTeam/OpMon/wiki/Releases)  
-[How to create an OpMon](https://github.com/OpMonTeam/OpMon/wiki/How-to-create-an-OpMon)  
 
-## To do
+## Contributing
 
 [Contributing](https://github.com/OpMonTeam/OpMon/blob/master/CONTRIBUTING.md)  
 [Issues](https://github.com/OpMonTeam/OpMon/issues)  
 [Projects](https://github.com/OpMonTeam/OpMon/projects)  
+[How to create an OpMon](https://github.com/OpMonTeam/OpMon/wiki/How-to-create-an-OpMon)  
 
 ## Resources
 
