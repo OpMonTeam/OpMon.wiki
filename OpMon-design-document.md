@@ -1,3 +1,6 @@
+## WARNING
+Information on this page is not up to date with the lastest taken decisions.
+
 ![](https://i.imgur.com/eH0F88f.png)
 
 The region in which the game takes place is constituted of several islands. The game is loosely divided in several “acts”, each one taking place on a different island. The player is not aware of those acts, it's just a convenient way of speaking of the different parts of the game.
