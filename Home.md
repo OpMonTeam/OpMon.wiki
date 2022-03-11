@@ -8,7 +8,7 @@ OpMon is totally free and open source. You can participate to the development by
 Thank you for following the OpMon development!
 
 If you have any questions, you can ask them on our [discord server](https://discord.gg/mvS67qu) !
-The commonalities and differences with Pokemon are available [here](https://github.com/OpMonTeam/OpMon/wiki/Commonalities-and-differences-with-Pokemon).
+The commonalities and differences with Pokemon are available [[here|Commonalities-and-differences-with-Pokemon]]
 
 This wiki has the goal to explain multiple things about the code, graphics, and directions taken for the development.
 
