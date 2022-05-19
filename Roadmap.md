@@ -13,7 +13,7 @@ This page is a list of features to add for future versions.
 * Tier difficulty system
 * High grass and wild encounters
 * Trainers
-* Basic IA for the battle system
+* Basic AI for the battle system
 * General improvements for the battle system (all dialogs, running functioning with speed and not possible for trainer battles, etc…)
 
 ### Alpha 0.6
